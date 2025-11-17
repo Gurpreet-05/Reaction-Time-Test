@@ -49,7 +49,7 @@ function Red(){
   function wrong(){
     setCount(5);
   }
-  return <div className="bg-red-500 flex flex-col justify-center items-center h-screen lg:gap-5 gap-2" onClick={wrong}>
+  return <div className="bg-red-400 flex flex-col justify-center items-center h-screen lg:gap-5 gap-2" onClick={wrong}>
     <div className="text-6xl">...</div>
     <div className="text-6xl">Wait for it</div>
   </div>
@@ -57,7 +57,7 @@ function Red(){
 
 function Soon(){
   const setCount=useSetRecoilState(count);
-  return <div className="bg-blue-500 flex flex-col justify-center items-center h-screen lg:gap-5 gap-1.5" onClick={()=>setCount(0)}>
+  return <div className="bg-red-400 flex flex-col justify-center items-center h-screen lg:gap-5 gap-1.5" onClick={()=>setCount(0)}>
     <div className="text-4xl sm:text-6xl">Too Soon!</div>
     <div className="text-sm lg:text-6xl sm:text-4xl">Click anywhere to test again</div>
   </div>
@@ -73,12 +73,12 @@ function Green() {
     setCount(3);
   }
   if(cnt===2){
-    return <div className="bg-green-500 flex flex-col justify-center items-center h-screen" onClick={calcTime}>
+    return <div className="bg-green-400 flex flex-col justify-center items-center h-screen" onClick={calcTime}>
       <div className="text-4xl sm:text-6xl">Click</div>
     </div>
   }
   else if(cnt===3){
-    return <div className="bg-green-500 flex flex-col justify-center items-center h-screen lg:gap-5 gap-1.5" onClick={()=>setCount(0)}>
+    return <div className="bg-green-400 flex flex-col justify-center items-center h-screen lg:gap-5 gap-1.5" onClick={()=>setCount(0)}>
       <div className="text-4xl sm:text-6xl">{t} ms</div>
       <div className="text-sm lg:text-6xl sm:text-4xl">Click anywhere to test again</div>
     </div>
